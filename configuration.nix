@@ -10,10 +10,10 @@
 		./desktop/soft/pkgs.nix
 		./desktop/soft/pipewire.nix
 		./desktop/soft/nixvim.nix
-		./modules/sddm.nix
+		#./modules/sddm.nix
 		./modules/virt.nix
-		./desktop/wm/mango.nix
+		./desktop/de/kde.nix
 	];
-
+       
 	system.stateVersion = "26.05";
 }

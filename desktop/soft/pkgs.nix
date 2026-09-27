@@ -38,14 +38,14 @@ environment.systemPackages = with pkgs; [
     winetricks
     lutris
     pcsx2
-
+    protonup-qt
     
 
    ];
 #### Fonts
 fonts.packages = with pkgs; [
   nerd-fonts.iosevka
-  maple-mono.Normal-Variable
+  
 ];
 
 }
