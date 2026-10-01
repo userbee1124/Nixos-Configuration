@@ -1,11 +1,6 @@
 {pkgs, ...}:
 {
 nixpkgs.config.allowUnfree = true;
-services.gvfs.enable = true;
-programs.xfconf.enable = true;
-programs.dconf.enable = true;
-programs.thunar.enable = true;
-services.tumbler.enable = true;
 environment.systemPackages = with pkgs; [
 #### Cli    
     wget
@@ -14,21 +9,20 @@ environment.systemPackages = with pkgs; [
     unrar
     unzip
     cloudflare-warp
-    fastfetch
+    pfetch
     btop 
     appimage-run
     p7zip
     dust
     tree 
-    rmpc
-    mpc
     mpd
+    mpc
+    rmpc
 #### Gui
     firefox-esr    
     transmission_4-gtk
     nicotine-plus
     telegram-desktop
-    anki-bin
 #### Mpv
     mpv
     yt-dlp
@@ -38,9 +32,6 @@ environment.systemPackages = with pkgs; [
     winetricks
     lutris
     pcsx2
-    protonup-qt
-    
-
    ];
 #### Fonts
 fonts.packages = with pkgs; [

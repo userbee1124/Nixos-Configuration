@@ -16,5 +16,9 @@
     dolphin-plugins
     krdp
     baloo-widgets
+    konsole
+  ];
+  environment.systemPackages = with pkgs; [
+    foot
   ];
 }

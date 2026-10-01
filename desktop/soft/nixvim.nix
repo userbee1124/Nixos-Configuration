@@ -63,6 +63,8 @@
 
           # Nix (раз уж правишь конфиг системы)
           nil_ls.enable = true;
+	  qmlls.enable = true;
+
 	  # rust
 	  rust_analyzer = {
             enable = true;

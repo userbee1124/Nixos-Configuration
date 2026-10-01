@@ -12,7 +12,7 @@
 		./desktop/soft/nixvim.nix
 		#./modules/sddm.nix
 		./modules/virt.nix
-		./desktop/de/kde.nix
+		./desktop/wm/labwc.nix
 	];
        
 	system.stateVersion = "26.05";

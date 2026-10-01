@@ -11,14 +11,13 @@
 
   programs.mango.enable = true;
 
-	  programs.noctalia = {
-	enable = true;
+	programs.noctalia = {
+		enable = true;
 
-	recommendedServices.enable = true;
+		recommendedServices.enable = true;
 
-	systemd.enable = true;
-	};
-    
+		systemd.enable = true;
+		};
   environment.systemPackages = with pkgs; [
    grim
    slurp

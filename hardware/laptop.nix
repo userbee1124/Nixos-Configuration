@@ -12,6 +12,10 @@
   services.fwupd.enable = true;
 #### Libinput
  services.libinput.enable = true;
-
+#### 32 Bit
+hardware.graphics = {
+  enable = true;
+  enable32Bit = true;
+};
 
 }
