@@ -10,7 +10,11 @@
   };
 
   programs.mango.enable = true;
-
+  programs.thunar.enable = true;
+  programs.xfconf.enable = true;
+  services.tumbler.enable = true;
+  services.gvfs.enable = true;  
+  programs.xwayland.enable = true;
 	programs.noctalia = {
 		enable = true;
 
@@ -26,6 +30,7 @@
    nwg-look
    brightnessctl
    imv
+   pywalfox-native
   ];
 
 

@@ -1,4 +1,4 @@
-{ config, pkgs, serpantinum, ... }:
+{ config, pkgs, ... }:
 {
 
   xdg.portal = {
@@ -10,15 +10,20 @@
   };
 
   programs.niri.enable = true;
-  programs.serpantinum.enable = true;
- 
+  
+  programs.noctalia = {
+		enable = true;
+
+		recommendedServices.enable = true;
+
+		systemd.enable = true;
+		};
   programs.thunar.enable = true;
   programs.xfconf.enable = true;
   services.tumbler.enable = true;
   services.gvfs.enable = true;
 
   environment.systemPackages = with pkgs; [
-   serpantinum.packages.${pkgs.stdenv.hostPlatform.system}.default
    grim
    slurp
    foot

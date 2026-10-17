@@ -1,5 +1,6 @@
 {pkgs, ...}:
 {
+programs.steam.enable = true;
 nixpkgs.config.allowUnfree = true;
 environment.systemPackages = with pkgs; [
 #### Cli    
@@ -9,20 +10,21 @@ environment.systemPackages = with pkgs; [
     unrar
     unzip
     cloudflare-warp
-    pfetch
+    fastfetch
     btop 
     appimage-run
     p7zip
     dust
     tree 
-    mpd
     mpc
+    mpd
     rmpc
 #### Gui
-    firefox-esr    
+    librewolf    
     transmission_4-gtk
     nicotine-plus
-    telegram-desktop
+    localsend
+    obsidian
 #### Mpv
     mpv
     yt-dlp
