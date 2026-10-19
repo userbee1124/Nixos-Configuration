@@ -1,4 +1,4 @@
-{pkgs, ...}:
+{pkgs, inputs,...}:
 {
 programs.steam.enable = true;
 nixpkgs.config.allowUnfree = true;
@@ -16,11 +16,11 @@ environment.systemPackages = with pkgs; [
     p7zip
     dust
     tree 
-    mpc
     mpd
+    mpc
     rmpc
 #### Gui
-    librewolf    
+    firefox    
     transmission_4-gtk
     nicotine-plus
     localsend

@@ -10,10 +10,10 @@
 		./desktop/soft/pkgs.nix
 		./desktop/soft/pipewire.nix
 		./desktop/soft/nixvim.nix
-		./modules/login.nix
 		./modules/virt.nix
+	        ./modules/login.nix
 		./desktop/wm/mango.nix
-		./desktop/wm/oxwm.nix
+		./desktop/de/xfce.nix
 	];
        
 	system.stateVersion = "26.05";

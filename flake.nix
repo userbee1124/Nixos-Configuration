@@ -11,17 +11,14 @@
     
 
     noctalia.url = "github:noctalia-dev/noctalia";
-    serpantinum.url = "github:ilyamiro/serpantinum";
-    ambxst.url = "github:Axenide/Ambxst";
     nixvim = {
       url = "github:nix-community/nixvim";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-		 
-  };
+    };
      
 
-  outputs = { self, nixpkgs, mangowm, noctalia, nixvim, serpantinum, ambxst, ... }:
+  outputs = { self, nixpkgs, mangowm, noctalia, nixvim, ... }:
     let
       system = "x86_64-linux";
     in {
@@ -29,7 +26,7 @@
         inherit system;
 
         specialArgs = {
-          inherit mangowm noctalia nixvim serpantinum ambxst;
+          inherit mangowm noctalia nixvim;
         };
 
         modules = [
@@ -41,8 +38,7 @@
           mangowm.nixosModules.mango
           noctalia.nixosModules.default
 	  nixvim.nixosModules.nixvim
-	  serpantinum.nixosModules.default
-	  ambxst.nixosModules.default
+	  
 
         ];
 

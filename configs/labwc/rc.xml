@@ -1,0 +1,103 @@
+<labwc_config>
+   <mouse>
+  <default />
+
+  <context name="Frame">
+    <!-- Alt + левая кнопка: двигать окно -->
+    <mousebind button="A-Left" action="Press">
+      <action name="Focus" />
+      <action name="Raise" />
+    </mousebind>
+    <mousebind button="A-Left" action="Drag">
+      <action name="Move" />
+    </mousebind>
+
+    <!-- Alt + правая кнопка: ресайз окна -->
+    <mousebind button="A-Right" action="Press">
+      <action name="Focus" />
+      <action name="Raise" />
+    </mousebind>
+    <mousebind button="A-Right" action="Drag">
+      <action name="Resize" />
+    </mousebind>
+  </context>
+</mouse>
+  <keyboard>
+    <repeatRate>40</repeatRate>
+    <repeatDelay>300</repeatDelay>
+
+    <default />
+
+    <!-- Звук и яркость -->
+    <keybind key="XF86AudioRaiseVolume" allowWhenLocked="yes">
+      <action name="Execute" command="noctalia msg volume-up" />
+    </keybind>
+    <keybind key="XF86AudioLowerVolume" allowWhenLocked="yes">
+      <action name="Execute" command="noctalia msg volume-down" />
+    </keybind>
+    <keybind key="XF86AudioMute" allowWhenLocked="yes">
+      <action name="Execute" command="noctalia msg volume-mute" />
+    </keybind>
+    <keybind key="XF86MonBrightnessUp" allowWhenLocked="yes">
+      <action name="Execute" command="noctalia msg brightness-up" />
+    </keybind>
+    <keybind key="XF86MonBrightnessDown" allowWhenLocked="yes">
+      <action name="Execute" command="noctalia msg brightness-down" />
+    </keybind>
+
+    <!-- Панели Noctalia -->
+    <keybind key="A-d">
+      <action name="Execute" command="noctalia msg panel-toggle launcher" />
+    </keybind>
+    <keybind key="A-s">
+      <action name="Execute" command="noctalia msg panel-toggle control-center" />
+    </keybind>
+    <keybind key="A-return">
+      <action name="Execute" command="foot" />
+		</keybind>
+      <keybind key="A-e">
+      <action name="Execute" command="thunar" />
+    </keybind>
+    <keybind key="A-q">
+    <action name="Close" />
+    </keybind>  
+    <keybind key="Print">
+    <action name="Execute" command="noctalia msg screenshot-region" />
+    </keybind>
+    <keybind key="A-l">
+      <action name="Execute" command="noctalia msg session lock" />
+    </keybind>
+    <!-- Переключение воркспейсов: Alt+цифра -->
+    <keybind key="A-1"><action name="GoToDesktop" to="1" /></keybind>
+    <keybind key="A-2"><action name="GoToDesktop" to="2" /></keybind>
+    <keybind key="A-3"><action name="GoToDesktop" to="3" /></keybind>
+    <keybind key="A-4"><action name="GoToDesktop" to="4" /></keybind>
+
+    <!-- Отправить окно: Ctrl+цифра -->
+    <keybind key="C-1"><action name="SendToDesktop" to="1" follow="no" /></keybind>
+    <keybind key="C-2"><action name="SendToDesktop" to="2" follow="no" /></keybind>
+    <keybind key="C-3"><action name="SendToDesktop" to="3" follow="no" /></keybind>
+    <keybind key="C-4"><action name="SendToDesktop" to="4" follow="no" /></keybind>
+  </keyboard>
+
+  <desktops number="4" />
+   <theme>
+  <cornerRadius>8</cornerRadius>
+  <keepBorder>yes</keepBorder>
+  <dropShadows>yes</dropShadows>
+
+  <font place="ActiveWindow">
+    <name>Iosevka Nerd</name>
+    <size>10</size>
+  </font>
+  <font place="InactiveWindow">
+    <name>Iosevka Nerd</name>
+    <size>10</size>
+  </font>
+	</theme>
+<windowRules>
+  <windowRule identifier="*">
+    <serverDecoration>no</serverDecoration>
+  </windowRule>
+</windowRules>
+</labwc_config>
