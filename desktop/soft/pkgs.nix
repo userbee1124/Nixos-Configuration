@@ -1,5 +1,6 @@
 {pkgs, inputs,...}:
 {
+
 programs.steam.enable = true;
 nixpkgs.config.allowUnfree = true;
 environment.systemPackages = with pkgs; [
@@ -15,16 +16,17 @@ environment.systemPackages = with pkgs; [
     appimage-run
     p7zip
     dust
-    tree 
-    mpd
-    mpc
-    rmpc
+    tree
+    picom
 #### Gui
-    firefox    
+    firefox-esr   
     transmission_4-gtk
     nicotine-plus
-    localsend
-    obsidian
+    strawberry
+		#  flameshot
+    vesktop
+    obs-studio
+    telegram-desktop
 #### Mpv
     mpv
     yt-dlp
@@ -33,11 +35,11 @@ environment.systemPackages = with pkgs; [
     wineWow64Packages.stable
     winetricks
     lutris
-    pcsx2
+    
    ];
 #### Fonts
 fonts.packages = with pkgs; [
-  nerd-fonts.iosevka
+ 
   
 ];
 

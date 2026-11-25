@@ -10,22 +10,22 @@
 
   boot.initrd.availableKernelModules = [ "xhci_pci" "nvme" "usb_storage" "sd_mod" ];
   boot.initrd.kernelModules = [ ];
-  boot.kernelModules = [ ];
+  boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/3c7d88f0-3769-4074-9d14-8a98cc16f478";
+    { device = "/dev/disk/by-uuid/5f418be8-a94d-4c70-a674-26dd34068aec";
       fsType = "ext4";
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/91EB-50D6";
+    { device = "/dev/disk/by-uuid/7936-DD80";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
   swapDevices =
-    [ { device = "/dev/disk/by-uuid/89bd7cdf-7daf-43c9-8532-de7325c43472"; }
+    [ { device = "/dev/disk/by-uuid/ee8fc23f-3ae2-4290-a20b-1167206058c1"; }
     ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";

@@ -2,14 +2,13 @@
 {
 environment.systemPackages = with pkgs; [
     xfce.xfce4-whiskermenu-plugin
+    xfce.xfce4-xkb-plugin
     elementary-xfce-icon-theme
     gnome-themes-extra
-    alacritty
+    mousepad
 ];
 environment.xfce.excludePackages = with pkgs.xfce; [
-    mousepad
     xfce4-taskmanager
-    xfce4-terminal
     parole
 ];
  services.xserver = {

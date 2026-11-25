@@ -10,14 +10,18 @@
     };
     
 
-    noctalia.url = "github:noctalia-dev/noctalia";
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+
     nixvim = {
       url = "github:nix-community/nixvim";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     };
      
-
+nixConfig = {
+  extra-substituters = [ "https://noctalia.cachix.org" ];
+  extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
+};
   outputs = { self, nixpkgs, mangowm, noctalia, nixvim, ... }:
     let
       system = "x86_64-linux";
@@ -26,7 +30,7 @@
         inherit system;
 
         specialArgs = {
-          inherit mangowm noctalia nixvim;
+          inherit mangowm nixvim;
         };
 
         modules = [
