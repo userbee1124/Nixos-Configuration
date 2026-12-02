@@ -3,6 +3,7 @@
 
 programs.steam.enable = true;
 nixpkgs.config.allowUnfree = true;
+services.flatpak.enable = true;
 environment.systemPackages = with pkgs; [
 #### Cli    
     wget
@@ -17,16 +18,18 @@ environment.systemPackages = with pkgs; [
     p7zip
     dust
     tree
-    picom
+    woomer
+    mpd
+    mpc
+    rmpc
 #### Gui
     firefox-esr   
     transmission_4-gtk
     nicotine-plus
-    strawberry
 		#  flameshot
-    vesktop
-    obs-studio
-    telegram-desktop
+    discord
+    obsidian
+    telegram-desktop 
 #### Mpv
     mpv
     yt-dlp
@@ -39,7 +42,8 @@ environment.systemPackages = with pkgs; [
    ];
 #### Fonts
 fonts.packages = with pkgs; [
- 
+ maple-mono.NF-unhinted
+
   
 ];
 
