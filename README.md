@@ -3,7 +3,7 @@ MangoWm with Noctalia shell (v5.1)
 <img width="1920" height="1080" alt="screenshot_20260920_022436-region" src="https://github.com/user-attachments/assets/4fcc72cc-d89f-490b-8d9d-b6728c7fac8c" />
 
 
-# Структука
+# Структура
 ```text
 .
 ├── configuration.nix
