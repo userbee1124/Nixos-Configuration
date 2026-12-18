@@ -8,17 +8,12 @@
     elisa
     plasma-workspace-wallpapers
     okular
-    ark
     kate
-    kwin-x11
     ktexteditor
     khelpcenter
-    dolphin-plugins
     krdp
     baloo-widgets
-    konsole
+    
   ];
-  environment.systemPackages = with pkgs; [
-    foot
-  ];
+  
 }

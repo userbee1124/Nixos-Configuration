@@ -3,7 +3,6 @@
 
 programs.steam.enable = true;
 nixpkgs.config.allowUnfree = true;
-services.flatpak.enable = true;
 environment.systemPackages = with pkgs; [
 #### Cli    
     wget
@@ -18,27 +17,32 @@ environment.systemPackages = with pkgs; [
     p7zip
     dust
     tree
-    woomer
-    mpd
-    mpc
-    rmpc
 #### Gui
-    firefox-esr   
-    transmission_4-gtk
+    firefox-esr 
+    transmission_4-qt
     nicotine-plus
-		#  flameshot
     discord
     obsidian
-    telegram-desktop 
+    telegram-desktop
+    krita
+    strawberry
+    localsend
 #### Mpv
     mpv
     yt-dlp
     ffmpeg
 #### Games
     wineWow64Packages.stable
+    wineWow64Packages.stagingFull
     winetricks
-    lutris
-    
+    gamescope
+    protonup-qt
+   (lutris.override {
+    extraPkgs = p: with p.gst_all_1; [
+      gstreamer gst-plugins-base gst-plugins-good
+      gst-plugins-bad gst-plugins-ugly gst-libav
+    ];
+  })
    ];
 #### Fonts
 fonts.packages = with pkgs; [

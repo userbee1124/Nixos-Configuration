@@ -31,5 +31,6 @@ xdg.portal.wlr.settings.screencast = {
     brightnessctl
     imv
     pywalfox-native
+    papirus-icon-theme
   ];
 }
